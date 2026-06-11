@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "nome": "heineken 600ml",
+    "categoria": "cerveja",
+    "preco_custo": 9.0,
+    "preco_venda": 11.75,
+    "quantidade_estoque": 100,
+    "estoque_minimo": 12
+  }
+]
